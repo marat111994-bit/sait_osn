@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Вывоз и утилизация грунта в Москве | ДАН-МАКС</title>
+  <meta name="description" content="Перевозка грунта и отходов ОССиГ 4-5 класса в Москве. КП онлайн за 2 минуты. 50+ проверенных перевозчиков. +7 (985) 718-48-10" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    /* ─── CSS VARIABLES ─────────────────────────────────────── */
+    :root {
+      --surface-0: #F7F5F2;
+      --surface-1: #FFFFFF;
+      --surface-2: #F0EDE8;
+      --text-primary: #1A1917;
+      --text-secondary: #8A8278;
+      --border: #E2DDD8;
+      --accent: #E85D04;
+      --accent-secondary: #2D6A4F;
+      --destructive: #C62828;
+    }
+    body.dark {
+      --surface-0: #0E0D0C;
+      --surface-1: #1A1917;
+      --surface-2: #242220;
+      --text-primary: #F0EDE8;
+      --text-secondary: #6B6560;
+      --border: #2E2B28;
+      --accent: #F48C06;
+      --accent-secondary: #52B788;
+    }
+
+    /* ─── RESET & BASE ──────────────────────────────────────── */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--surface-0);
+      color: var(--text-primary);
+      font-size: 15px;
+      line-height: 1.6;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+    *, *::before, *::after {
+      transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { cursor: pointer; font-family: 'Inter', sans-serif; }
+    img { max-width: 100%; display: block; }
+
+    /* ─── TYPOGRAPHY ────────────────────────────────────────── */
+    .font-serif { font-family: 'DM Serif Display', serif; }
+    .font-mono  { font-family: 'JetBrains Mono', monospace; }
+
+    .label-section {
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+
+    /* ─── BUTTONS ───────────────────────────────────────────── */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 11px 20px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      border: none;
+      white-space: nowrap;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(232, 93, 4, 0.3);
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover {
+      background: var(--surface-2);
+    }
+    .btn-secondary:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+      transform: none;
+      box-shadow: none;
+    }
+    .btn-secondary:disabled:hover { background: transparent; }
+
+    /* ─── CARDS ─────────────────────────────────────────────── */
+    .card {
+      background: var(--surface-1);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 4px 16px rgba(0,0,0,0.04);
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+    body.dark .card {
+      box-shadow: 0 1px 0 rgba(255,255,255,0.04) inset, 0 4px 24px rgba(0,0,0,0.4);
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.14), 0 8px 32px rgba(0,0,0,0.07);
+    }
+    body.dark .card:hover {
+      box-shadow: 0 1px 0 rgba(255,255,255,0.06) inset, 0 8px 40px rgba(0,0,0,0.55);
+    }
+
+    /* ─── INPUTS ────────────────────────────────────────────── */
+    .input, .select {
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      color: var(--text-primary);
+      background: #F8F6F3;
+      border: 1.5px solid var(--border);
+      border-radius: 6px;
+      padding: 11px 14px;
+      outline: none;
+      width: 100%;
+      appearance: none;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    body.dark .input, body.dark .select {
+      background: #2A2825;
+    }
+    .input:focus, .select:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(232, 93, 4, 0.15);
+    }
+    .select-wrapper {
+      position: relative;
+    }
+    .select-wrapper::after {
+      content: '▼';
+      position: absolute;
+      right: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 10px;
+      color: var(--text-secondary);
+      pointer-events: none;
+    }
+
+    /* ─── LAYOUT HELPERS ────────────────────────────────────── */
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .section { padding: 80px 0; }
+
+    /* ─── SCROLL ANIMATION ──────────────────────────────────── */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ═══════════════════════════════════════════════════════════
+       HEADER
+    ═══════════════════════════════════════════════════════════ */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--surface-1);
+      border-bottom: 1px solid var(--border);
+      transition: box-shadow 0.3s ease, backdrop-filter 0.3s ease, background-color 0.3s ease;
+    }
+    .header.scrolled {
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      background: rgba(255,255,255,0.85);
+      box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    }
+    body.dark .header.scrolled {
+      background: rgba(26,25,23,0.85);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      height: 64px;
+    }
+    .logo {
+      font-family: 'DM Serif Display', serif;
+      font-size: 26px;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      flex-shrink: 0;
+    }
+    .logo span { color: var(--accent); }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      flex: 1;
+      justify-content: center;
+    }
+    .nav a {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      transition: color 0.18s ease;
+    }
+    .nav a:hover { color: var(--text-primary); }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+    .theme-toggle {
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      width: 36px;
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      color: var(--text-primary);
+      transition: background 0.18s ease;
+    }
+    .theme-toggle:hover { background: var(--surface-2); }
+
+    /* burger */
+    .burger {
+      display: none;
+      flex-direction: column;
+      gap: 4px;
+      background: transparent;
+      border: none;
+      padding: 4px;
+    }
+    .burger span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: var(--text-primary);
+      border-radius: 2px;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 64px 0 0 0;
+      background: var(--surface-1);
+      z-index: 99;
+      padding: 24px;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* ═══════════════════════════════════════════════════════════
+       HERO
+    ═══════════════════════════════════════════════════════════ */
+    .hero {
+      background: var(--surface-0);
+      padding: 72px 0 80px;
+    }
+    .dot-divider {
+      height: 1px;
+      background: repeating-linear-gradient(
+        to right,
+        var(--border) 0px,
+        var(--border) 4px,
+        transparent 4px,
+        transparent 12px
+      );
+      margin-bottom: 48px;
+    }
+    .hero-label {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 20px;
+    }
+    .hero-title {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(44px, 6vw, 80px);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin-bottom: 24px;
+    }
+    .hero-title .accent { color: var(--accent); }
+    .hero-subtitle {
+      font-size: 16px;
+      color: var(--text-secondary);
+      margin-bottom: 36px;
+      max-width: 520px;
+    }
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+    .hero-stats {
+      display: flex;
+      align-items: center;
+      gap: 0;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface-1);
+      overflow: hidden;
+      width: fit-content;
+    }
+    .stat-item {
+      padding: 14px 24px;
+      border-right: 1px solid var(--border);
+      text-align: center;
+    }
+    .stat-item:last-child { border-right: none; }
+    .stat-value {
+      font-family: 'DM Serif Display', serif;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      line-height: 1;
+    }
+    .stat-label {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-top: 4px;
+    }
+
+    /* ═══════════════════════════════════════════════════════════
+       SERVICES
+    ═══════════════════════════════════════════════════════════ */
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+    .section-label::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .service-card {
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .service-card-top {
+      height: 3px;
+      border-radius: 2px 2px 0 0;
+      margin: -28px -28px 8px;
+      border-radius: 8px 8px 0 0;
+    }
+    .service-card-top.accent { background: var(--accent); }
+    .service-card-top.border { background: var(--border); }
+    .service-card-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .service-title {
+      font-family: 'DM Serif Display', serif;
+      font-size: 22px;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+    }
+    .badge {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 3px 8px;
+      border-radius: 4px;
+      background: var(--surface-2);
+      color: var(--text-secondary);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .service-caption {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+      flex: 1;
+    }
+
+    /* ═══════════════════════════════════════════════════════════
+       ADVANTAGES
+    ═══════════════════════════════════════════════════════════ */
+    .advantages-section { background: var(--surface-0); }
+    .advantages-list {
+      display: flex;
+      flex-direction: column;
+    }
+    .advantage-row {
+      display: grid;
+      grid-template-columns: 60px 1fr 2fr;
+      align-items: center;
+      gap: 24px;
+      padding: 24px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .advantage-row:first-child { border-top: 1px solid var(--border); }
+    .advantage-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      color: var(--accent);
+      font-weight: 500;
+    }
+    .advantage-title {
+      font-family: 'DM Serif Display', serif;
+      font-size: 20px;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+    }
+    .advantage-desc {
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    /* ═══════════════════════════════════════════════════════════
+       HOW IT WORKS
+    ═══════════════════════════════════════════════════════════ */
+    .steps-track {
+      display: flex;
+      align-items: flex-start;
+      gap: 0;
+      margin-top: 48px;
+    }
+    .step-item {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      position: relative;
+    }
+    .step-connector {
+      flex: 1;
+      height: 2px;
+      background: var(--border);
+      align-self: flex-start;
+      margin-top: 17px;
+    }
+    .step-dot-wrap {
+      display: flex;
+      align-items: center;
+      width: 100%;
+      margin-bottom: 20px;
+    }
+    .step-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+      position: relative;
+      z-index: 1;
+    }
+    .step-dot.done { background: var(--accent-secondary); }
+    .step-dot.active {
+      background: var(--accent);
+      transform: scale(1.2);
+      box-shadow: 0 0 0 3px rgba(232,93,4,0.2);
+    }
+    .step-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+    .step-title {
+      font-family: 'DM Serif Display', serif;
+      font-size: 20px;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+      line-height: 1.2;
+    }
+
+    /* Alternate steps layout */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      margin-top: 0;
+    }
+    .step-card {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .step-indicator {
+      display: flex;
+      align-items: center;
+      gap: 0;
+    }
+    .step-circle {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--surface-2);
+      border: 2px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--accent);
+      flex-shrink: 0;
+      position: relative;
+      z-index: 1;
+    }
+    .step-line {
+      flex: 1;
+      height: 2px;
+      background: var(--border);
+    }
+    .step-card:last-child .step-line { display: none; }
+    .step-card-title {
+      font-family: 'DM Serif Display', serif;
+      font-size: 22px;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+      line-height: 1.2;
+    }
+    .step-card-desc {
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    /* ═══════════════════════════════════════════════════════════
+       FORM SECTION
+    ═══════════════════════════════════════════════════════════ */
+    .form-section {
+      background: var(--surface-2);
+      padding: 72px 0;
+    }
+    .form-header {
+      margin-bottom: 32px;
+    }
+    .form-header h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 36px;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin-top: 12px;
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr auto;
+      gap: 12px;
+      align-items: end;
+    }
+    .form-caption {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 14px;
+      letter-spacing: 0.03em;
+    }
+    .form-success {
+      display: none;
+      margin-top: 16px;
+      padding: 14px 18px;
+      background: var(--surface-1);
+      border: 1px solid var(--accent-secondary);
+      border-radius: 6px;
+      font-size: 14px;
+      color: var(--accent-secondary);
+    }
+    .form-success.visible { display: block; }
+
+    /* ═══════════════════════════════════════════════════════════
+       FOOTER
+    ═══════════════════════════════════════════════════════════ */
+    .footer {
+      background: var(--surface-1);
+      border-top: 1px solid var(--border);
+      padding: 40px 0 24px;
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+    .footer-brand .logo { font-size: 22px; margin-bottom: 8px; }
+    .footer-meta {
+      font-size: 12px;
+      color: var(--text-secondary);
+      font-family: 'JetBrains Mono', monospace;
+      line-height: 1.8;
+    }
+    .footer-contacts {
+      text-align: right;
+    }
+    .footer-contacts a {
+      display: block;
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-bottom: 6px;
+      transition: color 0.18s ease;
+    }
+    .footer-contacts a:hover { color: var(--accent); }
+    .footer-copy {
+      text-align: center;
+      font-size: 11px;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* ═══════════════════════════════════════════════════════════
+       RESPONSIVE
+    ═══════════════════════════════════════════════════════════ */
+    @media (max-width: 900px) {
+      .services-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .steps-grid {
+        grid-template-columns: 1fr;
+      }
+      .step-line { display: none; }
+      .advantage-row {
+        grid-template-columns: 48px 1fr;
+        grid-template-rows: auto auto;
+      }
+      .advantage-desc {
+        grid-column: 2 / 3;
+      }
+      .form-row {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto;
+      }
+      .form-row .btn-primary { grid-column: 1 / -1; width: 100%; justify-content: center; }
+    }
+
+    @media (max-width: 640px) {
+      .header-inner { gap: 12px; }
+      .nav { display: none; }
+      .burger { display: flex; }
+      .header-right .btn-primary { display: none; }
+
+      .hero { padding: 48px 0 56px; }
+      .hero-title { font-size: 38px; }
+      .hero-stats {
+        width: 100%;
+        flex-direction: column;
+      }
+      .stat-item {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+        padding: 12px 20px;
+      }
+      .stat-item:last-child { border-bottom: none; }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+      .section { padding: 56px 0; }
+      .advantage-row {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+      .footer-inner {
+        flex-direction: column;
+        gap: 20px;
+      }
+      .footer-contacts { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════
+     HEADER
+═══════════════════════════════════════════════════════════ -->
+<header class="header" id="header">
+  <div class="container">
+    <div class="header-inner">
+      <a href="/" class="logo">DANMAX<span>.</span></a>
+
+      <nav class="nav">
+        <a href="#services">Услуги</a>
+        <a href="#how">Как работаем</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-right">
+        <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">☀️</button>
+        <a href="/kp/" class="btn btn-primary">РАССЧИТАТЬ КП →</a>
+      </div>
+
+      <button class="burger" id="burgerBtn" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<nav class="mobile-menu" id="mobileMenu">
+  <a href="#services" onclick="closeMobileMenu()">Услуги</a>
+  <a href="#how" onclick="closeMobileMenu()">Как работаем</a>
+  <a href="#contacts" onclick="closeMobileMenu()">Контакты</a>
+  <a href="/kp/" class="btn btn-primary" style="text-align:center;justify-content:center;margin-top:8px;">РАССЧИТАТЬ КП →</a>
+</nav>
+
+<!-- ═══════════════════════════════════════════════════════════
+     HERO
+═══════════════════════════════════════════════════════════ -->
+<section class="hero">
+  <div class="container">
+    <div class="dot-divider"></div>
+
+    <p class="hero-label fade-up">Логистика · Москва и область</p>
+
+    <h1 class="hero-title fade-up">
+      Вывоз и утилизация<br>
+      <span class="accent">грунта</span> в Москве
+    </h1>
+
+    <p class="hero-subtitle fade-up">
+      ОССиГ 4 и 5 класса · КП за 2 минуты · 50+ перевозчиков
+    </p>
+
+    <div class="hero-buttons fade-up">
+      <a href="#form" class="btn btn-primary">РАССЧИТАТЬ СТОИМОСТЬ →</a>
+      <a href="tel:+79857184810" class="btn btn-secondary">+7 (985) 718-48-10</a>
+    </div>
+
+    <div class="hero-stats fade-up">
+      <div class="stat-item">
+        <div class="stat-value" data-count="50" data-suffix="+">0+</div>
+        <div class="stat-label">перевозчиков</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value" data-count="4" data-suffix=" ч">0 ч</div>
+        <div class="stat-label">до машины</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value" data-count="2" data-suffix=" мин">0 мин</div>
+        <div class="stat-label">на КП</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SERVICES
+═══════════════════════════════════════════════════════════ -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-label fade-up">
+      <span class="label-section">Услуги</span>
+    </div>
+
+    <div class="services-grid">
+      <!-- Card 1 -->
+      <div class="card service-card fade-up">
+        <div class="service-card-top accent"></div>
+        <div class="service-card-header">
+          <h3 class="service-title">Перевозка грунта</h3>
+        </div>
+        <p class="service-caption">ОССиГ 4–5 класса · Самосвалы любого тоннажа</p>
+        <a href="#form" class="btn btn-secondary" style="width:fit-content;margin-top:auto;">Подробнее →</a>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card service-card fade-up">
+        <div class="service-card-top accent"></div>
+        <div class="service-card-header">
+          <h3 class="service-title">Вывоз с утилизацией</h3>
+        </div>
+        <p class="service-caption">Под ключ · Акты по ФККО · Все документы</p>
+        <a href="#form" class="btn btn-secondary" style="width:fit-content;margin-top:auto;">Подробнее →</a>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card service-card fade-up">
+        <div class="service-card-top border"></div>
+        <div class="service-card-header">
+          <h3 class="service-title">Поставка инертных</h3>
+          <span class="badge">СКОРО</span>
+        </div>
+        <p class="service-caption">Песок · Щебень · ПГС</p>
+        <button class="btn btn-secondary" disabled style="width:fit-content;margin-top:auto;">Подробнее →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     ADVANTAGES
+═══════════════════════════════════════════════════════════ -->
+<section class="section advantages-section">
+  <div class="container">
+    <div class="section-label fade-up">
+      <span class="label-section">Почему мы</span>
+    </div>
+
+    <div class="advantages-list">
+      <div class="advantage-row fade-up">
+        <span class="advantage-num font-mono">01</span>
+        <h3 class="advantage-title">50+ перевозчиков в базе</h3>
+        <p class="advantage-desc">Находим машину даже в пиковый сезон</p>
+      </div>
+      <div class="advantage-row fade-up">
+        <span class="advantage-num font-mono">02</span>
+        <h3 class="advantage-title">Несколько объектов одновременно</h3>
+        <p class="advantage-desc">Собственная система контроля заявок</p>
+      </div>
+      <div class="advantage-row fade-up">
+        <span class="advantage-num font-mono">03</span>
+        <h3 class="advantage-title">Без своего парка</h3>
+        <p class="advantage-desc">Платите только за рейсы, без простоев</p>
+      </div>
+      <div class="advantage-row fade-up">
+        <span class="advantage-num font-mono">04</span>
+        <h3 class="advantage-title">Полный пакет документов</h3>
+        <p class="advantage-desc">Накладные, договоры, акты утилизации</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     HOW IT WORKS
+═══════════════════════════════════════════════════════════ -->
+<section class="section" id="how">
+  <div class="container">
+    <div class="section-label fade-up">
+      <span class="label-section">Как это работает</span>
+    </div>
+
+    <div class="steps-grid">
+      <!-- Step 1 -->
+      <div class="step-card fade-up">
+        <div class="step-indicator">
+          <div class="step-circle">01</div>
+          <div class="step-line"></div>
+        </div>
+        <h3 class="step-card-title">Заявка онлайн<br>за 2 минуты</h3>
+        <p class="step-card-desc">Заполните короткую форму — тип груза, объём, телефон. Никаких лишних вопросов.</p>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="step-card fade-up">
+        <div class="step-indicator">
+          <div class="step-circle">02</div>
+          <div class="step-line"></div>
+        </div>
+        <h3 class="step-card-title">Получаете готовое КП<br>с ценой</h3>
+        <p class="step-card-desc">Менеджер перезвонит и пришлёт коммерческое предложение с фиксированной ценой за рейс.</p>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="step-card fade-up">
+        <div class="step-indicator">
+          <div class="step-circle">03</div>
+        </div>
+        <h3 class="step-card-title">Машина на объекте<br>в срок</h3>
+        <p class="step-card-desc">Подбираем перевозчика, контролируем рейсы, предоставляем закрывающие документы.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     FORM
+═══════════════════════════════════════════════════════════ -->
+<section class="form-section" id="form">
+  <div class="container">
+    <div class="form-header fade-up">
+      <span class="label-section">Получить расчёт</span>
+      <h2>Узнайте стоимость<br>за 2 минуты</h2>
+    </div>
+
+    <form class="fade-up" id="leadForm" novalidate>
+      <div class="form-row">
+        <div class="select-wrapper">
+          <select class="select" name="cargo" required aria-label="Тип груза">
+            <option value="" disabled selected>Тип груза</option>
+            <option value="grunt-4">Грунт ОССиГ 4 класса</option>
+            <option value="grunt-5">Грунт ОССиГ 5 класса</option>
+            <option value="pesok">Песок / ПГС</option>
+            <option value="shcheben">Щебень</option>
+            <option value="other">Другое</option>
+          </select>
+        </div>
+
+        <input
+          class="input"
+          type="number"
+          name="volume"
+          placeholder="Объём, м³"
+          min="1"
+          aria-label="Объём груза"
+        />
+
+        <input
+          class="input"
+          type="tel"
+          name="phone"
+          placeholder="Телефон"
+          aria-label="Ваш телефон"
+        />
+
+        <button type="submit" class="btn btn-primary">ПОЛУЧИТЬ КП →</button>
+      </div>
+
+      <p class="form-caption">Свяжемся в течение 30 минут в рабочее время</p>
+
+      <div class="form-success" id="formSuccess">
+        ✓ Заявка принята! Менеджер свяжется с вами в течение 30 минут.
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════════════════════ -->
+<footer class="footer" id="contacts">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo">DANMAX<span>.</span></div>
+        <div class="footer-meta">
+          ИНН 1644104360<br>
+          ОГРН 1231600053288
+        </div>
+      </div>
+
+      <div class="footer-contacts">
+        <a href="mailto:info@danmax.moscow">info@danmax.moscow</a>
+        <a href="tel:+79857184810">+7 (985) 718-48-10</a>
+      </div>
+    </div>
+
+    <div class="footer-copy">© 2025 ООО «ДАН-МАКС»</div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════════════════════
+     JAVASCRIPT
+═══════════════════════════════════════════════════════════ -->
+<script>
+  /* ── THEME TOGGLE ─────────────────────────────────────── */
+  const themeToggle = document.getElementById('themeToggle');
+  const body = document.body;
+
+  function applyTheme(isDark) {
+    if (isDark) {
+      body.classList.add('dark');
+      themeToggle.textContent = '🌙';
+    } else {
+      body.classList.remove('dark');
+      themeToggle.textContent = '☀️';
+    }
+  }
+
+  // Init from localStorage
+  const savedTheme = localStorage.getItem('danmax-theme');
+  applyTheme(savedTheme === 'dark');
+
+  themeToggle.addEventListener('click', () => {
+    const isDark = body.classList.toggle('dark');
+    localStorage.setItem('danmax-theme', isDark ? 'dark' : 'light');
+    themeToggle.textContent = isDark ? '🌙' : '☀️';
+  });
+
+  /* ── HEADER SCROLL ────────────────────────────────────── */
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 20);
+  }, { passive: true });
+
+  /* ── MOBILE MENU ──────────────────────────────────────── */
+  const burgerBtn = document.getElementById('burgerBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+
+  burgerBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('open');
+  });
+
+  function closeMobileMenu() {
+    mobileMenu.classList.remove('open');
+  }
+
+  /* ── SCROLL ANIMATION (IntersectionObserver) ─────────── */
+  const fadeEls = document.querySelectorAll('.fade-up');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  fadeEls.forEach(el => observer.observe(el));
+
+  /* ── COUNTER ANIMATION ────────────────────────────────── */
+  function animateCounter(el) {
+    const target = parseInt(el.dataset.count);
+    const suffix = el.dataset.suffix || '';
+    const duration = 1200;
+    const start = performance.now();
+
+    function update(now) {
+      const elapsed = now - start;
+      const progress = Math.min(elapsed / duration, 1);
+      // ease-out
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const current = Math.round(eased * target);
+      el.textContent = current + suffix;
+      if (progress < 1) requestAnimationFrame(update);
+    }
+    requestAnimationFrame(update);
+  }
+
+  const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        animateCounter(entry.target);
+        counterObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  document.querySelectorAll('[data-count]').forEach(el => counterObserver.observe(el));
+
+  /* ── FORM SUBMIT ──────────────────────────────────────── */
+  const leadForm = document.getElementById('leadForm');
+  const formSuccess = document.getElementById('formSuccess');
+
+  leadForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    const phone = leadForm.querySelector('[name="phone"]').value.trim();
+    if (!phone) {
+      leadForm.querySelector('[name="phone"]').focus();
+      return;
+    }
+
+    // Simulate async submit
+    const submitBtn = leadForm.querySelector('[type="submit"]');
+    submitBtn.textContent = 'Отправляем...';
+    submitBtn.disabled = true;
+
+    setTimeout(() => {
+      formSuccess.classList.add('visible');
+      leadForm.reset();
+      submitBtn.textContent = 'ПОЛУЧИТЬ КП →';
+      submitBtn.disabled = false;
+    }, 900);
+  });
+</script>
+</body>
+</html>
